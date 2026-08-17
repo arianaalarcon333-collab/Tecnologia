@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Página Web</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            min-height: 100vh;
+        }
+
+        header {
+            background: rgba(0, 0, 0, 0.25);
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h2 {
+            font-size: 25px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffd369;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h1 {
+            font-size: 60px;
+            margin-bottom: 20px;
+            animation: aparecer 1.5s ease;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 30px;
+        }
+
+        .boton {
+            display: inline-block;
+            background: #ffd369;
+            color: #333;
+            padding: 15px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .boton:hover {
+            transform: scale(1.1);
+            background: white;
+        }
+
+        .tarjetas {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            padding: 30px;
+            flex-wrap: wrap;
+        }
+
+        .tarjeta {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 30px;
+            width: 250px;
+            border-radius: 20px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+            transition: 0.3s;
+        }
+
+        .tarjeta:hover {
+            transform: translateY(-10px);
+            background: rgba(255, 255, 255, 0.25);
+        }
+
+        .tarjeta h3 {
+            margin-bottom: 15px;
+            color: #ffd369;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+            background: rgba(0, 0, 0, 0.2);
+        }
+
+        @keyframes aparecer {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>🚀 Mi Web</h2>
+
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="inicio">
+        <h1>👋 ¡Hola!</h1>
+
+        <p>
+            Bienvenido a mi primera página web creada con HTML y CSS.
+        </p>
+
+        <a href="#servicios" class="boton">
+            Ver más
+        </a>
+    </section>
+
+    <section class="tarjetas" id="servicios">
+
+        <div class="tarjeta">
+            <h3>💻 HTML</h3>
+            <p>
+                HTML permite crear la estructura de una página web.
+            </p>
+        </div>
+
+        <div class="tarjeta">
+            <h3>🎨 CSS</h3>
+            <p>
+                CSS permite agregar colores, diseños y animaciones.
+            </p>
+        </div>
+
+        <div class="tarjeta">
+            <h3>⚡ JavaScript</h3>
+            <p>
+                JavaScript permite hacer que una página sea interactiva.
+            </p>
+        </div>
+
+    </section>
+
+    <footer id="contacto">
+        <p>© 2026 Mi Página Web | Creada en VS Code ❤️</p>
+    </footer>
+
+</body>
+</html>
